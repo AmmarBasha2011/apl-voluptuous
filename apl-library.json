@@ -1,0 +1,20 @@
+{
+  "name": "voluptuous",
+  "package": "voluptuous",
+  "version": "1.0.0",
+  "title": "مكتبة voluptuous — التحقق من البيانات للغة APL",
+  "description": "التحقق من البيانات. كلمات عربية للغة APL تلف حزمة voluptuous.",
+  "entry": "voluptuous_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "voluptuous"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "voluptuous"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-voluptuous"
+}
