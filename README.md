@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة voluptuous للغة APL
 
 التحقق من البيانات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `voluptuous`.
